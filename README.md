@@ -1,5 +1,4 @@
 <!-- mcp-name: io.github.CSOAI-ORG/meok-tacho-audit-mcp -->
-[![MCP Scorecard: 84/100](https://img.shields.io/badge/proofof.ai-84%2F100-5b21b6)](https://proofof.ai/scorecard/meok-tacho-audit-mcp.html)
 
 # meok-tacho-audit-mcp
 
@@ -76,7 +75,6 @@ meok-tacho-audit-mcp
 ## License
 
 MIT © 2026 Nicholas Templeman / MEOK AI Labs · [haulage.app](https://haulage.app)
-
 
 <!-- GEO-FOOTER:v1 -->
 
